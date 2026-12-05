@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sat Nov 28 22:38:02 2026 as: nmap -sT -sV -Pn -p- -&#45;open -&#45;script redis-info,http-title,http-server-header,ssl-cert -oX /out/nmap-internal-v2.xml nginx web redis -->
+<nmaprun scanner="nmap" args="nmap -sT -sV -Pn -p- -&#45;open -&#45;script redis-info,http-title,http-server-header,ssl-cert -oX /out/nmap-internal-v2.xml nginx web redis" start="1795905482" startstr="Sat Nov 28 22:38:02 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1795905490" endtime="1795905503"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.18.0.3" addrtype="ipv4"/>
+<hostnames>
+<hostname name="nginx" type="user"/>
+<hostname name="lab-v2-nginx-1.lab-v2_frontend" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65533">
+<extrareasons reason="conn-refused" count="65533" proto="tcp" ports="1-79,81-442,444-65535"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx</cpe></service><script id="http-title" output="Did not follow redirect to https://nginx/"><elem key="redirect_url">https://nginx/</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx</cpe></service><script id="ssl-cert" output="Subject: commonName=lab.local&#xa;Issuer: commonName=lab.local&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-11-28T22:34:13&#xa;Not valid after:  2026-12-28T22:34:13&#xa;MD5:     4ddc a9a7 6306 5ee7 9501 0e08 d0fe 5de1&#xa;SHA-1:   2944 06e9 8d6c 72b3 5f67 120c 93ab c139 a003 e2e0&#xa;SHA-256: 4abd d74b eec5 e52b 2d04 d50d cc0b 861d c5c6 41bd 3880 f05d a335 fd79 9e02 589a"><table key="subject">
+<elem key="commonName">lab.local</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">lab.local</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">CBC26A75373EF95529EB3FFCC5F959CBC742CC9F68CEC7AF47E4FAD28D62EDE8FAC7C7851141139C069F8FAD71FC7DB50F2E3B8CD5377E46C8296A3F0B90A8A04868EB9D40AC922CD6D24C0043BB0381B9614EAA425C38270E9FB55F1148EEB31B449DED2B65DA4DB1B63A087A599F7496561CBB1BF113BCDD65C11BB9B32659E4D19556CD84971266778457CB013CC0C6229FAD64E60501084530A7CD0C40E001D324DFF141206A0F462C25BBF42F1520B52DAB0F3FFEBCA8B1EF92EBBAA38C57078282646167941DD9AA7653E6EF6537A7DD5EFA55891F153D56C44640EE6E9A7D9DA571019211606BB46973F4FDE34F5810AA057BAB19C9449BF83D12C399</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">8D:73:57:1C:44:BC:85:79:E0:08:CA:0E:BE:2A:1C:0F:58:0D:BF:A3</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">8D:73:57:1C:44:BC:85:79:E0:08:CA:0E:BE:2A:1C:0F:58:0D:BF:A3</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:TRUE</elem>
+<elem key="critical">true</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-28T22:34:13</elem>
+<elem key="notAfter">2026-12-28T22:34:13</elem>
+</table>
+<elem key="md5">4ddca9a763065ee795010e08d0fe5de1</elem>
+<elem key="sha1">294406e98d6c72b35f67120c93abc139a003e2e0</elem>
+<elem key="sha256">4abdd74beec5e52b2d04d50dcc0b861dc5c641bd3880f05da335fd799e02589a</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIDCTCCAfGgAwIBAgIUEilXnuyI4Ni6uKjdERp5rXOCtDQwDQYJKoZIhvcNAQEL&#xa;BQAwFDESMBAGA1UEAwwJbGFiLmxvY2FsMB4XDTI2MTEyODIyMzQxM1oXDTI2MTIy&#xa;ODIyMzQxM1owFDESMBAGA1UEAwwJbGFiLmxvY2FsMIIBIjANBgkqhkiG9w0BAQEF&#xa;AAOCAQ8AMIIBCgKCAQEAy8JqdTc++VUp6z/8xflZy8dCzJ9ozsevR+T60o1i7ej6&#xa;x8eFEUETnAafj61x/H21Dy47jNU3fkbIKWo/C5CooEho651ArJIs1tJMAEO7A4G5&#xa;YU6qQlw4Jw6ftV8RSO6zG0Sd7Stl2k2xtjoIelmfdJZWHLsb8RO83WXBG7mzJlnk&#xa;0ZVWzYSXEmZ3hFfLATzAxiKfrWTmBQEIRTCnzQxA4AHTJN/xQSBqD0YsJbv0LxUg&#xa;tS2rDz/+vKix75LruqOMVweCgmRhZ5Qd2ap2U+bvZTen3V76VYkfFT1WxEZA7m6a&#xa;fZ2lcQGSEWBrtGlz9P3jT1gQqgV7qxnJRJv4PRLDmQIDAQABo1MwUTAdBgNVHQ4E&#xa;FgQUjXNXHES8hXngCMoOviocD1gNv6MwHwYDVR0jBBgwFoAUjXNXHES8hXngCMoO&#xa;viocD1gNv6MwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAEakB&#xa;Pz5LgWrg8XSXgdcqY4+PPumUJU7GEpi8RWh6uVDLgf0MZWeqDfVSNizIZWb90GE3&#xa;csvXCW3mDrrgcE2mXIdd+YqkQ9lx/4ZOhLm9WH9uE50td6GMzHi9ErBe7g250gKp&#xa;Pq4XGqYqVIHZFRU1LTiMmwiyy/yW5BaWeOesnSV08oXUNuKeB98NVQSHpWNDEbnj&#xa;tZOLW7crAXoMT+p3OFt1oVVl//Plfy8+vNOKkT3EL2oeFYZbfrkcg4UaHHpajcYV&#xa;QRGmha6vZbrhuHpvit+yL/jv4fmh5IkF4Qhkxy8IXjOiQ9SPm03saRGguPI/y+bR&#xa;LCW/Sdki6S/W8J8mmA==&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script></port>
+</ports>
+<times srtt="112" rttvar="103" to="100000"/>
+</host>
+<host starttime="1795905490" endtime="1795905503"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.18.0.2" addrtype="ipv4"/>
+<hostnames>
+<hostname name="web" type="user"/>
+<hostname name="lab-v2-web-1.lab-v2_frontend" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65534">
+<extrareasons reason="conn-refused" count="65534" proto="tcp" ports="1-7999,8001-65535"/>
+</extraports>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="Gunicorn" method="probed" conf="10"><cpe>cpe:/a:gunicorn:gunicorn</cpe></service><script id="http-server-header" output="gunicorn"><elem>gunicorn</elem>
+</script><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script></port>
+</ports>
+<times srtt="104" rttvar="104" to="100000"/>
+</host>
+<runstats><finished time="1795905503" timestr="Sat Nov 28 22:38:23 2026" summary="Nmap done at Sat Nov 28 22:38:23 2026; 2 IP addresses (2 hosts up) scanned in 20.99 seconds" elapsed="20.99" exit="success"/><hosts up="2" down="0" total="2"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sat Nov 28 22:36:53 2026 as: nmap -sT -sV -Pn -p- -&#45;open -&#45;script redis-info,http-title,http-server-header,ssl-cert -oX /out/nmap-internal-v1.xml nginx web redis -->
+<nmaprun scanner="nmap" args="nmap -sT -sV -Pn -p- -&#45;open -&#45;script redis-info,http-title,http-server-header,ssl-cert -oX /out/nmap-internal-v1.xml nginx web redis" start="1795905413" startstr="Sat Nov 28 22:36:53 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1795905413" endtime="1795905422"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.18.0.4" addrtype="ipv4"/>
+<hostnames>
+<hostname name="nginx" type="user"/>
+<hostname name="lab-v1-nginx-1.lab-v1_default" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65534">
+<extrareasons reason="conn-refused" count="65534" proto="tcp" ports="1-79,81-65535"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" version="1.21.6" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.21.6</cpe></service><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script><script id="http-server-header" output="nginx/1.21.6"><elem>nginx/1.21.6</elem>
+</script></port>
+</ports>
+<times srtt="162" rttvar="100" to="100000"/>
+</host>
+<host starttime="1795905413" endtime="1795905422"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.18.0.3" addrtype="ipv4"/>
+<hostnames>
+<hostname name="web" type="user"/>
+<hostname name="lab-v1-web-1.lab-v1_default" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65534">
+<extrareasons reason="conn-refused" count="65534" proto="tcp" ports="1-4999,5001-65535"/>
+</extraports>
+<port protocol="tcp" portid="5000"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="Werkzeug httpd" version="2.2.2" extrainfo="Python 3.12.16" method="probed" conf="10"><cpe>cpe:/a:python:python:3.12.16</cpe></service><script id="http-title" output="Site doesn&apos;t have a title (text/html; charset=utf-8)."></script><script id="http-server-header" output="Werkzeug/2.2.2 Python/3.12.16"><elem>Werkzeug/2.2.2 Python/3.12.16</elem>
+</script></port>
+</ports>
+<times srtt="147" rttvar="104" to="100000"/>
+</host>
+<host starttime="1795905413" endtime="1795905422"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.18.0.2" addrtype="ipv4"/>
+<hostnames>
+<hostname name="redis" type="user"/>
+<hostname name="lab-v1-redis-1.lab-v1_default" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65534">
+<extrareasons reason="conn-refused" count="65534" proto="tcp" ports="1-6378,6380-65535"/>
+</extraports>
+<port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="redis" product="Redis key-value store" version="6.0.20" extrainfo="64 bits" method="probed" conf="10"><cpe>cpe:/a:redislabs:redis:6.0.20</cpe><cpe>cpe:/a:redis:redis:6.0.20</cpe></service><script id="redis-info" output="&#xa;  Version: 6.0.20&#xa;  Operating System: Linux 6.18.33.2-microsoft-standard-WSL2 x86_64&#xa;  Architecture: 64 bits&#xa;  Process ID: 1&#xa;  Used CPU (sys): 0.053743&#xa;  Used CPU (user): 0.064561&#xa;  Connected clients: 3&#xa;  Connected slaves: 0&#xa;  Used memory: 927.35K&#xa;  Role: master&#xa;  Bind addresses: &#xa;    0.0.0.0&#xa;  Client connections: &#xa;    172.18.0.3&#xa;    172.18.0.5"><elem key="Version">6.0.20</elem>
+<elem key="Operating System">Linux 6.18.33.2-microsoft-standard-WSL2 x86_64</elem>
+<elem key="Architecture">64 bits</elem>
+<elem key="Process ID">1</elem>
+<elem key="Used CPU (sys)">0.053743</elem>
+<elem key="Used CPU (user)">0.064561</elem>
+<elem key="Connected clients">3</elem>
+<elem key="Connected slaves">0</elem>
+<elem key="Used memory">927.35K</elem>
+<elem key="Role">master</elem>
+<table key="Bind addresses">
+<elem>0.0.0.0</elem>
+</table>
+<table key="Client connections">
+<elem>172.18.0.3</elem>
+<elem>172.18.0.5</elem>
+</table>
+</script></port>
+</ports>
+<times srtt="122" rttvar="119" to="100000"/>
+</host>
+<runstats><finished time="1795905422" timestr="Sat Nov 28 22:37:02 2026" summary="Nmap done at Sat Nov 28 22:37:02 2026; 3 IP addresses (3 hosts up) scanned in 8.73 seconds" elapsed="8.73" exit="success"/><hosts up="3" down="0" total="3"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sat Nov 28 22:36:46 2026 as: nmap -sT -sV -Pn -p 1-10000 -&#45;open -oX /out/nmap-external-v1.xml 172.17.0.1 -->
+<nmaprun scanner="nmap" args="nmap -sT -sV -Pn -p 1-10000 -&#45;open -oX /out/nmap-external-v1.xml 172.17.0.1" start="1795905406" startstr="Sat Nov 28 22:36:46 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="10000" services="1-10000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1795905407" endtime="1795905413"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.17.0.1" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="9996">
+<extrareasons reason="conn-refused" count="9996" proto="tcp" ports="1-79,81-110,112-4999,5001-6378,6380-10000"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" version="1.21.6" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.21.6</cpe></service></port>
+<port protocol="tcp" portid="111"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="rpcbind" version="2-4" extrainfo="RPC #100000" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="5000"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="Werkzeug httpd" version="2.2.2" extrainfo="Python 3.12.16" method="probed" conf="10"><cpe>cpe:/a:python:python:3.12.16</cpe></service></port>
+<port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="redis" product="Redis key-value store" version="6.0.20" method="probed" conf="10"><cpe>cpe:/a:redislabs:redis:6.0.20</cpe></service></port>
+</ports>
+<times srtt="43" rttvar="41" to="100000"/>
+</host>
+<runstats><finished time="1795905413" timestr="Sat Nov 28 22:36:53 2026" summary="Nmap done at Sat Nov 28 22:36:53 2026; 1 IP address (1 host up) scanned in 6.82 seconds" elapsed="6.82" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

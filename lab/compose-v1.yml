@@ -1,0 +1,16 @@
+# Baseline deployment: every service published, one flat network, defaults everywhere.
+name: lab-v1
+services:
+  nginx:
+    image: nginx:1.21
+    ports: ["80:80"]
+    volumes: ["./nginx/v1.conf:/etc/nginx/conf.d/default.conf:ro"]
+    depends_on: [web]
+  web:
+    build: { context: ., dockerfile: web-v1/Dockerfile }
+    image: lab-web:v1
+    ports: ["5000:5000"]
+    depends_on: [redis]
+  redis:
+    image: redis:6.0
+    ports: ["6379:6379"]
